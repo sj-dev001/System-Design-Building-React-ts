@@ -4,10 +4,15 @@ import './App.css'
 
 function App() {
   return (
-    <>
-      <Greeting name="World" />
-      <Counter />
-    </>
+    <div className="app">
+      <p className="app-title">React + TypeScript Demo</p>
+      <div className="card">
+        <Greeting name="World" />
+      </div>
+      <div className="card">
+        <Counter />
+      </div>
+    </div>
   )
 }
 
